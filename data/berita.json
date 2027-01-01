@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:58:48.731Z",
+  "generatedAt": "2027-01-01T23:20:25.143Z",
   "windowDays": 7,
   "errors": [],
   "groups": [
@@ -8205,7 +8205,7 @@
       "keywordId": "k3",
       "title": "Gempa Bumi di Jawa Barat",
       "location": "Jawa Barat",
-      "count": 63,
+      "count": 60,
       "sources": 29,
       "firstSeen": "2026-10-28T06:09:31.000Z",
       "latest": "2027-01-01T13:58:00.000Z",
@@ -8632,27 +8632,6 @@
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BX0l4bVVJaV9aMXZHZEVmcDB2NUhoNzRGc0MtMHlYUUtCMVhoRzdGSlJLNkp4dE9yWjFCdDNCSW53NWFZbVBFc3NLMWM3U2JDd3BIeGJ2OGdGSHJ0YTZ3TkxQb1RCcjhvSzhRNko5U0ZDSlNrdGpTeWtmUmQ?oc=5",
           "source": "putraindonews",
           "publishedAt": "2026-12-26T01:07:37.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Magnitudo 4.4 Guncang Wilayah Kabupaten Karawang, Jawa Barat",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVJidDR1YkZySDJWNHJRV0k0YnZwZWQtYmprcjZKcXpyTjVLTV91WWNibEE2amkyTXR5cHhQTHZBc1FndVZ6VkhCY19wVkFCLTl3Q0lUNHpoRDM2eWg2M0NWTjNoS3pLRjRoM2txUWloUERRa0hiblI1NWxRMXRIdGNwSUZkOGVoOENjbzhLeDBDQ3l3TlNObEpIS0dBZU4wRzNSQVNtT0g3QQ?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T22:27:59.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Presiden Tinjau Lokasi Gempa Cianjur dan Instruksikan Penanganan Korban",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQek1PS0Y3UkZSazJ4LWtJRWpldTkwalpWYVVYMFQ0Q2s4ZHNLeFI3LVZDY05nRGxTSGN4aURkS1ZvR2tDXzZLTHRQSHRzQ2JKS19iS0JLSmNKQVpPc2RIQXRjeHBMVEwya25SbENIZ0hsUEthU3R6VVZpQkdJQ3IxcXV5WGI5TDdlQnRJVVdPUUVzbjNpTEdiUjMzU3J4Y3FtTUlfYnVhbXZ5dnBqN2VoWjhn?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T21:04:24.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "[UPDATE] Tim SAR Gabungan Kembali Temukan 1 Jenazah Korban Gempa Cianjur",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGJFMjNrTkxTMkJnV2otbkVERFRXcTdlRUVwNF9JSl94dWwzUjBTNno0RFowbGs3REFhb2FuSlJ0NGtEWjdzNlRrelRXdy11Zmtyal9nN0RaZlNYUXJ0bWY4WXlpbWc0YkFqOVRIVVNGS1FXanI1Y0lrQzVfS0t5TUtQbTRiMkZFZDNxRTY3N0wzUDdJV3BWOE5qMWZDNEhya2EtckhSNkRpdkV1UjEzMw?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T18:55:12.000Z",
           "alsoIn": []
         }
       ]
@@ -14628,8 +14607,8 @@
       "keywordId": "k2",
       "title": "Banjir di Bojonegoro",
       "location": "Bojonegoro",
-      "count": 59,
-      "sources": 23,
+      "count": 58,
+      "sources": 22,
       "firstSeen": "2026-12-22T04:00:00.000Z",
       "latest": "2027-01-01T10:19:26.000Z",
       "items": [
@@ -15044,13 +15023,6 @@
           "source": "Limapagi",
           "publishedAt": "2026-12-26T00:34:54.000Z",
           "alsoIn": []
-        },
-        {
-          "title": "Natal Berjalan Kondusif, Banjir Kepung 12 Desa di Taman Sidoarjo - memorandum.disway.id",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGQ3VlRZcGZvV1pVcUV0WVNBTHZ2bUhmWVEwYWZycXpONkdnRkRJd3NjY29oOVBXN2NkbmNDOFNfak55OVVodnN4am9aYVY2cV8yeEJ6SDViVGVITkZHYmpTRWVVZUVkVndOSlBMMEdCZi1PbjZORlp6LUNyek9DYlZrNW9McGpzVUllNVR2MUdrTzRWcHFWcV9COWFIZkN6U2FLX0lVb09Ca1dKOUkwbW1tREwzQjdJ0gGmAUFVX3lxTE9nNjEtSGNORzEtSE5Pb09xR1dFNVQ1dHMwR1NIdGlrdkUtOS0wbEFFVlVTeVQwRkFYQkp0ZEZwSU9ucjdscFhmV2wwRjBMdi16LWVHLXRVczVBLUxncGtEamc1b3VyaWtqcDN5VV9CUUJPT2FCX09IOGhpYXppY2tqb0pabnRneUx3dXRfQlRLdjB3Qk51T09jM0tBX180c1JXdGxYdGc?oc=5",
-          "source": "Memorandum.co.id",
-          "publishedAt": "2026-12-25T23:01:00.000Z",
-          "alsoIn": []
         }
       ]
     },
@@ -15146,8 +15118,8 @@
       "keywordId": "k3",
       "title": "Gempa Bumi di NTT",
       "location": "NTT",
-      "count": 112,
-      "sources": 18,
+      "count": 109,
+      "sources": 17,
       "firstSeen": "2026-10-05T13:01:05.000Z",
       "latest": "2027-01-01T09:44:45.000Z",
       "items": [
@@ -15914,27 +15886,6 @@
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdi1mZHBkTV9MMl9NY1FDN2hFYlpaNGxUR0xBQWtQVkNXWGM1U3R5UDRFaWVUU203RlZpcnNnMmVzaHNLVlJILXJoazQtdTB3SVlzTF9WSWQyZ0hzbElfYUNfekhfOVAyYW8ySHo4RU9ZUTBKaXBEZlc2MktHTjg3emlzZC1fZmJZVW5NZ2l5UmtBWjItbXhocnhsSkVNMDRrV25BZkJmRUJZQVd1dWFScEJvZnhCWkJWd2xPN1l6WTF4Q0M4RmxLVXNXOA?oc=5",
           "source": "Tribratanews",
           "publishedAt": "2026-12-25T23:46:48.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa M 5,6 Guncang Perairan Tolitoli, Tak Berpotensi Tsunami",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPODVKdGptdlFtV2JqaktCMTVaMjNISGdkSGRNZ1hHc0RoNVBhOFJkT0JJLU5uVTVFUVpNYTl3YWNYMVJPbDN2WUVtWk9QZ09fNkxhbXgwMHltTjZybVpNa01XOGJqU2dJRU5Ed0NfY3V4VHg1WDd5Rk5jU0hibWVYdkRmUkhyTEgxMmhCa0VYSTN3NC1oc3VyTG9wNGJHczhkTGo5TmJzbWJTQ0J4QW12Y1NwSQ?oc=5",
-          "source": "Kompas.com",
-          "publishedAt": "2026-12-25T23:09:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa magnitudo 5,9 melanda wilayah Toli-Toli, Sulawesi Tengah",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeDNSSXZ4MTUyVGFxQlZiUTB4akNBdHhmZ1AtQ3ZDMFByaXNJSjkza2FVdjFvYVNBYkZ1NkE5VThSc1FNTlp2RVB6T0RfU1EzRnZJb1pSR3V1eUR1b25tSFVqSEFRTFl5V1hkQ0pWaVJjMXNfODc4Ymx3QlZGbUt5UHh2Qlh5Rko0Smh2N2pfOExUcm9VMVloUktiVHRiSURNUW5yZU95RQ?oc=5",
-          "source": "ANTARA News",
-          "publishedAt": "2026-12-25T22:55:31.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Bumi Bermagnitudo 3,0 Guncang Ende, Nusa Tenggara Timur",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzQ1Z2lOSHhUUGFKTWwxb2tFR05nYjEwRThfRFVlRW5PUXNodVVjN094T2p2d0xLMHRjODk0QVpMODhXcG5KdkVkSFFBaTN2d2U3U1F1UFl0ZjhRaUhIZmlydjVDeFFsakUwTk03bDBJVmdQVGVMa3A2LWNLY2k1cGdMRGdfNWZWR1laOHAtdUNzOWMtQ3M2SUtaMWpzZ3ZwVFJR?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T21:54:36.000Z",
           "alsoIn": []
         }
       ]
@@ -17688,8 +17639,8 @@
       "keywordId": "k3",
       "title": "Gempa Bumi (Umum & Terkait)",
       "location": null,
-      "count": 41,
-      "sources": 21,
+      "count": 39,
+      "sources": 19,
       "firstSeen": "2026-10-06T11:50:00.000Z",
       "latest": "2027-01-01T07:19:55.000Z",
       "items": [
@@ -17964,20 +17915,6 @@
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMVRTbHVOV1ROeXduMC1kNkNPQzJib0dfLTBBS25MYTZxZ09YcUZCZ2hEVS1aSWhJc3lNZ0RTc1lILWktVGUyUWVSRmFPdDZGSm5kVjZhN1VQWUlIMXhETW5vbk5hU21XWHFOcTRkazV6SGZia3hCTEZwbEM1Tk1MLXh1Mk16ZG5nNlNPaG1zWm41bWVNb1l6QkNpYzdIT3BtWDBpT0dJZ0x5Mm9xTGlma21VdkZ3Wlpjc1VIbjZxNVRMdnl3OGs4QVllMUI1SXdfcHhhY2lTdw?oc=5",
           "source": "Lintas Nusantara",
           "publishedAt": "2026-12-26T01:07:54.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Hari Ini di Indonesia: Toli-Toli Diguncang Magnitudo 5,9",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQXN1N2JGWThkOWtrTnlBOGtpTGNhUzlBOTk4dDJ2bWV1RGFQMHdOWmNVZ0pjbHJSVy1aNlpwYjhOYjdZVktNZlVJZ1dMbndMSXVCeW5seENrUEZQRGQ1dTFnMDhJelJMMWVUaGtxNG5TRE5NM3VJNVJLSGJ6cjkwWG85TzhMVk1rb1kxTg?oc=5",
-          "source": "Penasultra",
-          "publishedAt": "2026-12-25T22:41:58.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Arti Status Gempa Tak Berpotensi Tsunami BMKG: Panduan Baca 2026",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmFnR1dpaC1sd1JkQlQyLWEtUHVGVW02ZEhYRkVudXVXM0FoTVhSMlJZb1NMT2l5TV9Wek1NREpEejhzNWlLVHUtLWNkYkRNbmhPQUpKMElEX3piRGtxcndqQWhkdDhuNDZIRGtmWkE4UjdJaXlrNlo1UDFHSkxGWS14UFRGOTdjQmJxLWZlaVFrRzhnNFNXcHBYX25sTUdwb2YtcUhIalJaVlBL?oc=5",
-          "source": "JournalArta",
-          "publishedAt": "2026-12-25T22:00:00.000Z",
           "alsoIn": []
         }
       ]
@@ -21625,8 +21562,8 @@
       "keywordId": "k2",
       "title": "Banjir di Batang",
       "location": "Batang",
-      "count": 77,
-      "sources": 52,
+      "count": 74,
+      "sources": 51,
       "firstSeen": "2026-10-07T05:50:38.000Z",
       "latest": "2027-01-01T04:40:24.000Z",
       "items": [
@@ -22157,27 +22094,6 @@
           "source": "Minangsatu",
           "publishedAt": "2026-12-26T01:45:52.000Z",
           "alsoIn": []
-        },
-        {
-          "title": "Rp171,79 Miliar Disiapkan untuk Atasi Abrasi dan Banjir Rob Pesisir Batang dan Demak, mulai dari Tanggul Laut",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTXhyWGRBa2FMa2tsUkZfM1ZwMlJhV05XYTFud2JWajJfRlVhMWlwNDEtbGh1QlN0aFpOS2VVZE05S1BqNHQ5aTlHb1cxVW5VejJTT29WdUd1UHZVdXpabzY4UnVSUjZPVFRvNVV3ZjVvS05INXktUGFCR1l4Q0FRWnVNYnVsX21pM3hIMGl6YWp3amN6VU1rbjlSOHNkelg2SE0wUVNqUmhxWmkzT2ZOT1BpajZPZ1JjUWVKNGJsaXJMZVd6N1NZSzZ4SDRTU2xnQ1VEVW5UV042dGFGLXJMY3hsWDZpOFJvd2hTRHBCcUU1aFhhMm85NjBFbU1sZw?oc=5",
-          "source": "Cilacap Update",
-          "publishedAt": "2026-12-25T23:01:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "BWS Sumatera V Tangani Penyempitan Sungai Batang Pangian di Solok Selatan",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY3NzRjVwRW92LUxRYTFRWXdobzA5NkJPc1hUTDZQRlltZTRKRmpQNnlZVTk2aExYX2hUbUZOOEowM2d6dEJVRTZGaWp4Q1JCM0ZaNHE0RnRrT2VOUnNlVDVheDEzMDJpdHFWbnYwSUh2UUN5OGJMNVFaVTE2b2FWN184bld2UjM2M1RoLUdmM1VObmxpVzctRVFHTkpXdw?oc=5",
-          "source": "Salingka Media",
-          "publishedAt": "2026-12-25T19:27:44.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Penyempitan Sungai Batang Pangian Ditangani, Upaya Kurangi Risiko Banjir di Solok",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGQ3MnFnQnZzM2VwVFpfMERXejM1bU1VQktUd2pGUnIzdEZZRkxJZXNadnAwTEpKVjVDT3hJcGFaNXp1MklqMXV5bEZJNjRSY0lpSmlSUGtoZnFfUU90UHJwMVhoVUFjZTJ3SzNLdExQNTRoTVNobWxzSWtSNDRodXhFN3FhNk9DQkV0dl9TUFU3cEg4QnNTR005SmduSzhIYVRYTHhDNjcyeFRGMVVfaFhpdVY5SlBobzRiNERlUQ?oc=5",
-          "source": "RRI.co.id",
-          "publishedAt": "2026-12-25T18:31:00.000Z",
-          "alsoIn": []
         }
       ]
     },
@@ -22667,8 +22583,8 @@
       "keywordId": "k2",
       "title": "Banjir di Tangerang",
       "location": "Tangerang",
-      "count": 59,
-      "sources": 44,
+      "count": 58,
+      "sources": 43,
       "firstSeen": "2026-12-07T09:02:45.000Z",
       "latest": "2027-01-01T01:43:20.000Z",
       "items": [
@@ -23080,13 +22996,6 @@
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTNWWnBFcW9uQ0kybGtfQnR2SENyMGJ2X2tuS0lNcERCSmsydjhPQnkwbUxrdFY2VTY1Z052NUNvNl9TbWVDcXRPXzQwc2UtYXRrb1ppblE1WW5KcnNXejZ4dVdHMkpPSUZmRDREdEhKTVZMMlAzUUhYWk95ek1Pbk1BaVRTTEEyU2NwX3ZuN3RVNWJwcnR5a3pIcmZsVVptVW8xbW5SWVNtakliOGlB0gG0AUFVX3lxTE1UX242OGxhdzNrZGl1dEMzSnFRMFh3bUgwUnE4M2Ztd2U3ZkhrMGJNcjQ1S2ZOckNodkppZGFzRF9VQ1VZWHJkdlI2bjl0cUVYaW5PVXVuckNpZEoxRFhfY1JaNjVsYXhOdXJ3OVNtOWZWNmRtc1h1V2NxQXpMd0pwTldVTmx6enFVODJNU0ZwNFBHVllXZklCWlZ1ajZkRHAxR0FIb1A1alNqdlhOSXVCT2dBWA?oc=5",
           "source": "Koran Jakarta",
           "publishedAt": "2026-12-26T05:00:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Saluran Air Perumahan Grand City Daru Diduga Tak Sesuai Kajian, Warga Terdampak Banjir",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFF1UXFJVkRBLTJCMGNGTnBseW5ER25EeDJKNU9MWmdIMEJkOHNndGdDbzhFMWNHcVNGUFJCbUlSd29ydU85TzJLbnJacDdkZVY5eExHZS1sYWNHNnVMZlRlWXlBakFNc0EzMmlkT3RwQmxlelV3aFM3RVlnVEdhTHc2WDBYWW81QUZ5R2M1aWFfOXZlS2JqY0VpOGM3S1NkMU5LbDRMU2c0cHlHT0liLWdyRTVWMUxKd2t5aFhwaU15QQ?oc=5",
-          "source": "Tangerang Online",
-          "publishedAt": "2026-12-25T21:38:42.000Z",
           "alsoIn": []
         }
       ]
@@ -24075,8 +23984,8 @@
       "keywordId": "k1",
       "title": "Kebakaran Hutan di Papua Selatan",
       "location": "Papua Selatan",
-      "count": 11,
-      "sources": 6,
+      "count": 10,
+      "sources": 4,
       "firstSeen": "2026-12-19T03:08:44.000Z",
       "latest": "2026-12-31T23:00:18.000Z",
       "items": [
@@ -24149,15 +24058,6 @@
           "source": "Tempo.co",
           "publishedAt": "2026-12-26T08:00:00.000Z",
           "alsoIn": []
-        },
-        {
-          "title": "Maudy Ayunda Foundation Salurkan Bantuan untuk 700 KK Terdampak Kekeringan di Papua Selatan",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOEJuR0ZWNlp1MjBmSmVnV3hMR0I0Tmk5NlNIWU9TbFl1OEhSeG5FUkRSemYxdW1yYWVWcHNKZlhFUzlmWHk2ZnljMmZReUdrdGtLX2VoOHBXc0tVX3ZkSjFUQk9oWnI3UGJVQl9OMno0RkhsWk5xTzNUYU5hdjJZZ0EzZVZuT3haVTI2ZmM4SjJia21JVzlzVEVGYlRYd0Y4bC1TVU5XcHl1MGRqUmE4d1JpTdIBswFBVV95cUxQMWNjX3ZLX29yV2lBek8xeHJTOFRhOHphQzBmWTRwU2RnejNhd2lBb2NUemhPZDJ1TnFyMUFuSkdIY1lmajBBQkMyV2hrTXJEOC1FdFA4NFhiR1ZoT1JkN2Y2bHNQX3BlWU9MQ2dLMHNabGF0ZGtUUExfUTN1T2RWR254YW1rcDN3bmlCcE5KUzhjTUtDTWwyME1pejdpcFNvWEdlOWNIRjcxN2w1bWtQOWJmVQ?oc=5",
-          "source": "Olenka",
-          "publishedAt": "2026-12-25T23:10:00.000Z",
-          "alsoIn": [
-            "pilar.id"
-          ]
         }
       ]
     },
@@ -24647,7 +24547,7 @@
       "keywordId": "k2",
       "title": "Banjir di Cilegon",
       "location": "Cilegon",
-      "count": 69,
+      "count": 65,
       "sources": 21,
       "firstSeen": "2026-10-06T07:59:48.000Z",
       "latest": "2026-12-31T17:18:19.000Z",
@@ -25107,34 +25007,6 @@
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaFFWNjljT0xTWWRqMFpIZkEwY3dHYjVySTMxd2NCZ3I4MnI0a0VfMDNQS21ycWtONEtXU3pDYl9sR2h0ckF3aHhOZTVjTEVsX1BoTUpXaDNvR3N3NEg3TG5vMUlqTTZKbWhhTkVVT3pKcnZ3OTI0MXdCZ2NadlNzaFRSWk9kbTdIa3JqZVFxOU1scVhXcU4ya1hjTnpPVGRLMlhuZlFOQTd5ZkEwSUtMeFU3SWNMX2tvaXU3MTZDblBLZDBISkdScTRwWW5GQVF4bkhsQzVHbk9NTFJoR0F4XzdR?oc=5",
           "source": "Berita Cilegon",
           "publishedAt": "2026-12-25T23:45:56.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Teken MoU dengan Bank Banten, Pemkot Cilegon Dorong Optimalisasi Pengelolaan Keuangan Daerah",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb3NpcVVXRUNlODNDU09NejdwZ1FlUVBQa09KMlYwN3BLY2JvOU1BQWR3dGlzblAxeVA5dEJvMjF6Nm9PbS0wWE1veWItTzBWVG05OUt2aVpyWlNXenhpNG8wWDBqR0J0eVJOanpHTWttY1R3VWJfTVJENktPOXFnaDNYRHBkUWhSZTVJeGNPcFlIMzhic1pEYVNVZVUxaUdlSjdEcHZXd1FCSXFNZ09uWkZVb1VWVmpXZXB2ejBOVlZIclJadXRoeUlITHlfSzRmekNmQ09VVTVqaTF2?oc=5",
-          "source": "Berita Cilegon",
-          "publishedAt": "2026-12-25T18:48:38.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Dana ISWMP untuk Cilegon Murni Bantuan, Bukan Pinjaman",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc25tMWR0cTE3WnRyYnYtM0M3M2NzZ095N19sZFZMclJLSlNLNFp6dUI2aEZvWF9uejJZVDBZS2h3YzRJLTJLUnhxZnRlYjlERjNzTVY3RVAwMm5XcElweTR1UndfczByZ3FadjNaMHhzVUttZkJ1dkRYU2ZyRTBtODlYdWhQd0Fjc0h2ci1ldTR4Q0RpWThGTUhZbEtNc0E1ajcwYmJhV3l4Zw?oc=5",
-          "source": "Berita Cilegon",
-          "publishedAt": "2026-12-25T18:18:10.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Robinsar, Anak Kampung dari Pesisir dilantik jadi Wali Kota Cilegon oleh Presiden Prabowo",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON25mSFdEUjJVc3hsYUlUWmU0LXllb0ZLMkpOT2o0NFN2bFlaSlQ5aFdtMjQ0c09KV3k0MFRUOTJFU2tWcmJzMzhLQ3dWRVkyaXl5VVlTMmVGazR5WG16SWZJbDRTdW5LQUx4N3BDa2tSSUxmdnJOT0xpb2huSzduUUlqVHNMczQxd1JNS1cxNHlSdFA1b0w2Nl9jclhGYlotb28xb1FLZGNEbXJ5bkZhUFVrbnVSNU5UZWJuRG1JSWg4Q0lqRUdZWURyaHFRbjJlOVY2dEtXcTU?oc=5",
-          "source": "Berita Cilegon",
-          "publishedAt": "2026-12-25T18:16:50.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Wali Kota Cilegon Robinsar dan Kepala Perpustakaan Nasional RI Aminudin Aziz Resmikan Perpusda Kota Cilegon",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbUxEbTFvREdzLUlOX21GNm56X3IxT3FaWE5salljUWtDcWlQOXdlYXZxaWJ6R3NnekJ5YkZmUnRaUE5Hc2dvWE9uaTBxczI3TjdIWXRpQU13dHhIZmRRMGoyRmZwNm85ZlZGemZvcUtoRjRBUVlxVE9MTk1RYktiQmtwNVJEMkRNOWwzZ1RRa1Y4bmlQSHZySkdudTF4ZWx3SGVmVnJuTU03SE14cjA2N3BaVTBPSFRadjg3a2RpLUJYMW5pU2ZKWjdNbkRWd2NVUTl0WndlaTRZZ0x6WUlGcHJMNkdPMXdZQS0yanVYMUI?oc=5",
-          "source": "Berita Cilegon",
-          "publishedAt": "2026-12-25T18:15:47.000Z",
           "alsoIn": []
         }
       ]
@@ -25775,7 +25647,7 @@
       "keywordId": "k2",
       "title": "Banjir di Pasuruan",
       "location": "Pasuruan",
-      "count": 37,
+      "count": 36,
       "sources": 20,
       "firstSeen": "2026-12-21T04:10:55.000Z",
       "latest": "2026-12-31T14:35:46.000Z",
@@ -26033,13 +25905,6 @@
           "source": "Tribunjatim.com",
           "publishedAt": "2026-12-26T00:31:10.000Z",
           "alsoIn": []
-        },
-        {
-          "title": "Dua Desa Terdampak Banjir di Sidoarjo Jadi Sasaran Bantuan Alumni Unair",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR2QzYzlLV2xOTGp6WEpXZjhvV21LSTF3Y2ZKUWRKeVBMdmxuOHJZWDlEUnRVSC1TWkRiVnJPZ2RDZlViX3F2cTlrM1B2WUVOQUVKWkxTZjFTNC14b28xRDhmekdHMkxUMjZzZDR0U01UTERNVUtKbm9RcFlub3IwLWlBUkNkd3JGX281cUF0a0RYQk51OTViR09MWXg?oc=5",
-          "source": "harianbangsa.net",
-          "publishedAt": "2026-12-25T23:08:00.000Z",
-          "alsoIn": []
         }
       ]
     },
@@ -26105,8 +25970,8 @@
       "keywordId": "k3",
       "title": "Gempa Bumi di Aceh",
       "location": "Aceh",
-      "count": 175,
-      "sources": 97,
+      "count": 173,
+      "sources": 95,
       "firstSeen": "2026-10-07T05:37:00.000Z",
       "latest": "2026-12-31T12:57:34.000Z",
       "items": [
@@ -27358,20 +27223,6 @@
           "alsoIn": [
             "dialeksis.com"
           ]
-        },
-        {
-          "title": "Hari Ini 22 Tahun Lalu: Refleksi Tsunami Aceh 26 Desember 2004, Bagaimana Kesiapan Kita?",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3BrSGluSTExcnpMRFBsRDd6MENYNXA3RS1fN3drTklCZHZwaUNEeUhBQVp5YkJoMkF2SDBqbzA2Y3lWSk96MktwMnlkaHlqR0h1Y05tanBucXM2UjhFSHpIdGdPZ2xEYzBGblNBWW1GbHRhM1BrNkNSX2hjWHgwanFhZlF4c2JCd3RDdktUWi1RYkpsNjE5VVAyODFaT0tfbzY2bGRjeGJESHBaNXBKQl80ejN2OEdibGc?oc=5",
-          "source": "Universitas Komputama Cilacap",
-          "publishedAt": "2026-12-25T22:02:19.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "26 Desember 2026 Memperingati Hari Apa? Ada Tsunami Aceh dan 4 Peringatan Lainnya",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmoxNnZ1aDdQbTRLcWVpN1dWN1YtbDVHQlVreWdJdXZOZWpiWk5RR2FqejhNeHhTUlRYalpUcnVKMjJlcUxXTEYtd2EwLW9yODhDcmFWVlhKR0MxMllaWDlmNmRnSC1QMGFkMEo3cENlSG8wQ010NlFJb0ZaYnZaVEtiaUQ3dkljVmM1V2Y1SWswa3Y2X3hjUjROV19UWVU?oc=5",
-          "source": "SINATA.ID",
-          "publishedAt": "2026-12-25T18:00:00.000Z",
-          "alsoIn": []
         }
       ]
     },
@@ -30012,7 +29863,7 @@
       "keywordId": "k2",
       "title": "Banjir di Aceh",
       "location": "Aceh",
-      "count": 99,
+      "count": 98,
       "sources": 63,
       "firstSeen": "2026-10-05T20:14:48.000Z",
       "latest": "2026-12-31T08:34:00.000Z",
@@ -30720,13 +30571,6 @@
           "source": "Tribratanews",
           "publishedAt": "2026-12-25T23:44:30.000Z",
           "alsoIn": []
-        },
-        {
-          "title": "Gandeng Karang Taruna, Kapolsek Salurkan Bantuan Terdampak Banjir",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTAwd0FwNElVVHVRc25veGx2MTB5WWhjamFiZ3dGOVhVb2tFWGdPYUVwUjNqUTdaZWczd0s3LTNTV2dPVVBvV3VIcEROUVF6Z2NDWWcxOWZfUXBBZTJUdVNwVlJoYUJEWUVhTDQ2MzV3YjJfSVFpTjNYSm1NdThudnFpOTV5dEhMX0NGamRiN0lqQ2h1TmYxaXZn?oc=5",
-          "source": "Waspada.id",
-          "publishedAt": "2026-12-25T22:43:00.000Z",
-          "alsoIn": []
         }
       ]
     },
@@ -31064,7 +30908,7 @@
       "keywordId": "k1",
       "title": "Kebakaran Hutan di Jawa Timur",
       "location": "Jawa Timur",
-      "count": 2,
+      "count": 1,
       "sources": 1,
       "firstSeen": "2026-12-14T04:00:00.000Z",
       "latest": "2026-12-31T06:38:10.000Z",
@@ -31074,13 +30918,6 @@
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZl9rOGNOQW9UQURPTUdzWExrUFJtUHg5NG1vTFpualVwYVg4NmRZaWFBSGZXRUROaFlOUE5oVkdBYU51VEtpMTRKaUhNQUFWT180Zjlpd1RaZmJtbTljMElNUmItM0ZEalNRVG9QTGpMOUlmSTdxVzlWWkJQNk1zY0dfRkV3a3hmYnhqZUZ1ZnY1ekFYLVRSTDFuRXNYOGVLS0RIVFVId1FISS1E?oc=5",
           "source": "Tribratanews",
           "publishedAt": "2026-12-31T06:38:10.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Polda Jatim Terjunkan Pasukan BKO Tangani Karhutla di 9 Wilayah",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkI5SXRMWTVIU1Azb2dRQ1JWZlVjOG0zY0EycVcwQ0d2WndaNVBhcVdjbWtNZjd4QUt1SWFUSDB5RUc5eGdJS1ZKRFMzVjZPamNYanZZeTl4Q2JMMGt0YzJ2SDd0OG5XRmdpR2EwZnBPN2ZBWjhBVW1HOWpHN0RvWWd6aUxoOEtXWjdnMzBiWlBLNW4wZUlJQVliNkxxV2NRdUhtd2Nlaw?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T18:55:18.000Z",
           "alsoIn": []
         }
       ]
@@ -32277,7 +32114,7 @@
       "keywordId": "k3",
       "title": "Gempa Bumi di Sulawesi Utara",
       "location": "Sulawesi Utara",
-      "count": 32,
+      "count": 30,
       "sources": 3,
       "firstSeen": "2026-10-05T08:30:00.000Z",
       "latest": "2026-12-31T05:52:18.000Z",
@@ -32490,20 +32327,6 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNm94SnU0WEpPVk5hMGE4S2JCbjNTYms1STFuSkdPclZSSHMwU0hNbzYwVTVBZnlZT3h1YXVHV09aWXR2b1BoWVJEeENhNFROV2tHYy0ybnh3LWRGU3lrNF9uXzN2QXdJLW1IS005b28wVVU4VUVQQTZaNTBTcmlZUmZwdC1BdFJURGRvOWtXRjZlYTJMaDFqRXZwYTVqRkw2dXl6bUFxX2w?oc=5",
           "source": "Tribratanews",
           "publishedAt": "2026-12-26T01:52:55.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Berkekuatan Magnitudo 3,0 Guncang Wilayah Bitung, Sulawesi Utara",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHFpajR1Tmw2ZGZKNzM0VGtGZVJ5aGNmZExlUXZXNXlQV1pfYlV2dFU3ekU1MkZxT0M5dlFqQW0xUnBMZy1uSDdack9DUTAtN3A5dVZmaHY3TURYOUFoUkFuMWJZQXlSazRjZFVlZG45cXhwVXFHcGtRSTRnT2xQQjQxc18zcWwwUms3eVN2SEhFN0dCQmNPQ1prN1RIUkpXWW16amNQajN5aERxV21jQV9vcGk3ZlU?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T23:03:53.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Berkekuatan Magnitudo 3,1 Guncang Wilayah Nias Selatan, Provinsi Sumatera Utara",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYWlHZHRiUDhUQjhkTmhsMXZLRkgzUEVJUVZ1Z19MSHBVUFRIM3ZVWnBhYlBlaHFuak52SW1vc0ItSUFfX0hDSE5yZ05GZWw5QWtDYUx4SGNyQ1Q2RHJ0V2sxcTl6ZlRlV21rbmtjS0JETk1NRU0xUzZxRUEyemZVVFl6MFotbHNoZVJqRERZakFZTUJ2Y3J6WEZaRnVWa28xUHBNXy0tTy0zRGRWem5kX01rMXVfUXlDY1FiYzdfSE5Odjg?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T20:40:53.000Z",
           "alsoIn": []
         }
       ]
@@ -32857,7 +32680,7 @@
       "keywordId": "k1791790471894",
       "title": "Prabowo di Kabinet",
       "location": "Kabinet",
-      "count": 41,
+      "count": 40,
       "sources": 31,
       "firstSeen": "2026-12-17T16:16:30.000Z",
       "latest": "2026-12-31T04:57:09.000Z",
@@ -33141,13 +32964,6 @@
           "source": "G-news.id",
           "publishedAt": "2026-12-26T02:27:27.000Z",
           "alsoIn": []
-        },
-        {
-          "title": "Prabowo Minta Pasokan BBM, LPG, dan Listrik Aman Selama Libur Natal 2026 dan Tahun Baru 2027 - JakartaTerkini.id",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjNYd0lqUEg2alVhOURKWGRIQUxRMHd2QlpQTkRnR3VORVdPdXdELVNURUJqckNNQlluM3ZIZEdsb2hjT3pzUlU4ZUxvSUk5YU9wY3JLbnJEVXRDR0xDZ01uc1B0UUY3aXN4Z0NLUHczRjVkWEN2SjdlLWZpRWVvWS10V0NMUDNCeUdPbk9URUJtcnFPUkJiMWd4MGMwWVEzRl9xNFh4OVhYbnhvMWI1MDFXVHRlUmw5czE3X1lmTFdVRmJPYVNsT1FxRFBiSVctaGZWUEF30gHbAUFVX3lxTE5YNXU5QkgybkxsMTNRTFZHX1hGWXFrWXdIdEd1Z0d6UDJJUU80enpBbk1BckJyc1VsVTVfeDNnSjZWV1NVOEZrZmRQQVJocnpnaThaYTVfYzNfVmVWUmNJbWtYNVBEaW9LQ3pvLV9XeFhIVFFDTE91SGFFVlZxa2JpSlI3WkZHdlNya05rSEhpRllfNUtFZlJ1TUQ4WnR3ZlVKS1AtZ3p2ZktXQlRBZERSc1FRWjlMMDNqcnVzQkFHNjdGUER5S2Y1MGFNXzBEVHl3NEVLbjQ1VTlUMA?oc=5",
-          "source": "JakartaTerkini.id",
-          "publishedAt": "2026-12-25T21:01:52.000Z",
-          "alsoIn": []
         }
       ]
     },
@@ -33246,8 +33062,8 @@
       "keywordId": "k3",
       "title": "Gempa Bumi di Maluku",
       "location": "Maluku",
-      "count": 57,
-      "sources": 18,
+      "count": 54,
+      "sources": 16,
       "firstSeen": "2026-10-09T15:38:48.000Z",
       "latest": "2026-12-31T04:17:59.000Z",
       "items": [
@@ -33629,27 +33445,6 @@
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsQWxqcHlBZWpnc2E4NGdHT2gzVEJBN3RPOEJ6ZkgxZVVuazh1ZEJUdnJZNWdzTlZBS2I3UHJPMlJLcDE1dmVtaGpKWHNNLWJkc0VjWnFpYzU1bmpjcGwzNlpFbWI?oc=5",
           "source": "Limapagi",
           "publishedAt": "2026-12-25T23:27:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Guncang Maluku Tengah dan Wilayah Indonesia Jelang Natal 2026",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41c3JsTExTUXVrTWxFcEVrbHFQZkJhMDAyRUlRN3owU2EzNWltWUprSXhHOFJBY1Uycl96eVY5bGxWQ2xYVmRibHdWZERwTlRIa3hTdkxncFI2MU5IbGJpV3NZVUY3czF6enBnU0hR?oc=5",
-          "source": "BeritaJejaring.co.id",
-          "publishedAt": "2026-12-25T22:06:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa lemah magnitudo 2.7 - Laut Maluku, 32 km di barat dari Pulau Mayu , Provinsi Maluku Utara, Indonesia, on 26 Des 2026 pukul 05:04 (GMT +9)",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb09hZ0lYX0JZdS1DQkZEcjAybS1rMC1vaXFMTVUxNDY5ZUhMU05IcGdBMUdjMURkS3ZKMTRRaEp2MHN1azlrSDc4aHVEX090akEybUtkUzNHS1pMYlZsOUJsT1VnbTNrX3ZsTmh1Yk1PME5sRXMwT1lVNXRhdmh2RFR0RXRnc1ZETUZPdm9Db2F2QVF3LVR1eE5vd2VlMHlYbzYtTFczS3pEMHBYS25yTFRXU0Q3YmNfMmZsV3BVRVFTdw?oc=5",
-          "source": "Volcano Discovery",
-          "publishedAt": "2026-12-25T20:08:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Magnitudo 3,9 Terjadi 87 Km di Selatan Maluku Tengah",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemVOQndhZUh3dkpDVlZxZVViSldqY2RSZWNXcU1GLVRkZDJzV3Q5VjBMZXFZMU95cHpmOTNXeGNHUWJBaXBPSEhadFZKNi1FanE0NzBEa3BqUkpYSnR2YktHUTZ4dy1jNFNMcEV6QU41RVR6M0p4NlRCS1lqOFJTck5DWVpwX1RYdFNucy03NXJwVkFtdkdz?oc=5",
-          "source": "Headline.co.id",
-          "publishedAt": "2026-12-25T17:59:04.000Z",
           "alsoIn": []
         }
       ]
@@ -35428,7 +35223,7 @@
       "keywordId": "k1791790471894",
       "title": "Prabowo di Cilegon",
       "location": "Cilegon",
-      "count": 20,
+      "count": 18,
       "sources": 8,
       "firstSeen": "2026-12-03T23:00:59.000Z",
       "latest": "2026-12-30T22:52:30.000Z",
@@ -35572,22 +35367,6 @@
           "publishedAt": "2026-12-26T17:07:37.000Z",
           "alsoIn": [
             "suarasiber.co.id"
-          ]
-        },
-        {
-          "title": "Pelantikan Pejabat Pimpinan Tinggi Pratama, Wali Kota Cilegon Tekankan Penyegaran dan Percepatan Program",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUFBHckp1ZTg5Q0pzZGh1UVVYZlRKR2J3cVJudWZxSmNSbmNISFgzUVVyMXRfZ1JmeHlpSnFMa0NzaGI1LXpXT09aRGFtOC1tQ1Q2YXJmaUNHWEtfUjVReDlQWThGdnVVX3c2al83c3V2VFlIUDFIVkNsakhlU2FTZWpvajl1RGxjUTdWRnR5VzR4aUZEcUwzYzdmRnBoNjNSTlBnbXZFV1N1RHVuWUt5bmU1Skw5WXN0LXhvcUZ4VWhhMGUwZ25ud3Azb0VYOWFuemxRX1hQcVRocW1SMmI0UEY4ZE1wWWZfWDcyMw?oc=5",
-          "source": "Berita Cilegon",
-          "publishedAt": "2026-12-25T19:42:31.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Pemkot Cilegon Raih Penghargaan Kepala Daerah Inovatif di Radar Banten Award 2025",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUE1YVi1VelRTcDB4WG43RTBnZmw3WVRpbEhiTllFVnV5SXBJWHEtaDRiSUdxNzBPZE5KTnRXQzdUQTVPeWtIaDVmNnYtYlk0QlhaV0ZpX05RVXNXYnIzN3R2YXRMTzBEODdsVE9HWjczSTNSX3NGWENPOS1aQTZUSDJ6TFBsMFZJbThVdFdVVHp2WVl3MDJCVnV0c0VTSzhobmt5aUk0ZXU2QzFHRzNIVDNTTlZQMUliY3FLSkFYUXNiYUtGYmV4QlRMU0liQQ?oc=5",
-          "source": "Berita Cilegon",
-          "publishedAt": "2026-12-25T18:15:51.000Z",
-          "alsoIn": [
-            "Website Kota Cilegon"
           ]
         }
       ]
@@ -36965,8 +36744,8 @@
       "keywordId": "k3",
       "title": "Gempa Bumi di NTB",
       "location": "NTB",
-      "count": 61,
-      "sources": 3,
+      "count": 60,
+      "sources": 1,
       "firstSeen": "2026-11-03T07:50:37.000Z",
       "latest": "2026-12-30T11:23:22.000Z",
       "items": [
@@ -37389,15 +37168,6 @@
           "source": "Tribratanews",
           "publishedAt": "2026-12-25T23:25:17.000Z",
           "alsoIn": []
-        },
-        {
-          "title": "Gempa bumi magnitudo 5,9 landa wilayah Toli-Toli, Sulawesi Tengah",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFp1TmhjRWp2dFBvbllpa3pGWkplRXJuV0pSNVdQZzhIV1Z1bnlXR1dmRWxMbXpYc1lMVTNZYUpCWUlwVW5HTUtSMHAtaFRlUHRPM3owQm9wNEY1WmQ4WlRocmhrVFdLeHFsMGlER0NZWk43amU4ZUFFbW1iSVd1WVJLaUt5amVraVZKdUhPazFVbGd0ZnpqYk1ZeHBZWnRSdmhEWHBJYmxYenp5?oc=5",
-          "source": "ANTARA News Mataram",
-          "publishedAt": "2026-12-25T22:40:17.000Z",
-          "alsoIn": [
-            "ANTARA News"
-          ]
         }
       ]
     },
@@ -37632,8 +37402,8 @@
       "keywordId": "k2",
       "title": "Banjir di Sejumlah Daerah",
       "location": "Sejumlah Daerah",
-      "count": 53,
-      "sources": 44,
+      "count": 51,
+      "sources": 43,
       "firstSeen": "2026-12-22T03:46:00.000Z",
       "latest": "2026-12-30T10:04:00.000Z",
       "items": [
@@ -37994,20 +37764,6 @@
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX05DOHlwbFlnTG5lRk13M3RqRU5zX2paTkYwUUVodnpTakFUZ0VadmJfbHd5SUdLeDRJcm00THdCOEJiS1plRllVTjl1Rl9zNnIxczJRRmxXcXdCOTJ4ODlEUElKTkxYZlhqUlhseGkwMEFZQ2haUDdXNFlvLTlpOFFMT0JyX1VDOEo5NENRVklZd1dnaEd6TFN5SmdjaTFZckhDdEZVR2JZeVVTbW1INHVqZkROTG1WbU9vMVlR?oc=5",
           "source": "Aktual.com",
           "publishedAt": "2026-12-26T01:00:15.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Sidoarjo Terendam Banjir",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DNG1FRGIxcXIwaHotQTVQalN0eUNFal8xZm5jUTg2aXRrdjBiYXg2N0h0S0FJNG4xUXkwZ2dDX1VQVllvUWVNYWNSZk9Rcm1xc1ZJV3BwcmhsSTlWaEROUXBWRi1pbHpXbkE?oc=5",
-          "source": "jatimupdate.id",
-          "publishedAt": "2026-12-25T23:11:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "BNPB Catat Banjir, Longsor, Cuaca Ekstrem, dan Abrasi di Sejumlah Daerah",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZC1EbUhjd1VQV2NDYXRhYjBWbHNwNE1FOWo0aURkOGpoOGxwWk12b2tKLTg1S3U4SDF1M19ETndnbmNHT0FfOG9hMU9VNVF0TDZqSUp3SEFra0dYRXZrSFdsdVkwX3dmRm1fR0JuQzdNNGdrN1drMXU0LXE5SDZzUHZHWnpEYXJodjZoaVg2R2l2VnQxT3UwcjhVR3lKeUtjRUxIU3BpSQ?oc=5",
-          "source": "Headline.co.id",
-          "publishedAt": "2026-12-25T18:43:04.000Z",
           "alsoIn": []
         }
       ]
@@ -38583,7 +38339,7 @@
       "keywordId": "k3",
       "title": "Gempa Bumi di Tangerang",
       "location": "Tangerang",
-      "count": 29,
+      "count": 28,
       "sources": 1,
       "firstSeen": "2026-12-23T02:05:13.000Z",
       "latest": "2026-12-30T06:53:37.000Z",
@@ -38783,13 +38539,6 @@
           "source": "Tribratanews",
           "publishedAt": "2026-12-26T00:39:24.000Z",
           "alsoIn": []
-        },
-        {
-          "title": "Polres Tangerang Kota Intensifkan Patroli Ops. Cipta Kondisi, Antisipasi Potensi Gangguan Kamtibmas",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc2oyRkpzSzF3THUxUXhoamFNYTlRdm94U0VFU2dTd0dFNUt3Zk9wMURnVFhtS0V2bUFybWZsamZIaUl1Q0tlaVdiSXFLS3dLMnFfYkJwRkliOHpGbVZTSndVRF9xNjVpandmaU05XzhiS2FGTU9OYXozbF9FcWtHTWpIVFdlcUJDZVBmc2JaejJKeUdNMWt3WkhreTQxMUtEMTZGeHNGWTBOck9oeW0zYzhwNzBaZG4wYzVwYTA3enFIeVRBeUd2Yjlxc0hMZ2tLSV9MWg?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T19:56:48.000Z",
-          "alsoIn": []
         }
       ]
     },
@@ -38836,7 +38585,7 @@
       "keywordId": "k1791790499403",
       "title": "Makan Bergizi Gratis (MBG) di SPPG",
       "location": "SPPG",
-      "count": 51,
+      "count": 50,
       "sources": 43,
       "firstSeen": "2026-12-14T17:10:00.000Z",
       "latest": "2026-12-30T06:37:06.000Z",
@@ -39193,13 +38942,6 @@
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVh5aldWV29Ca09PekVrOHF5ajIwZVRBNThtNTBBZW5rcnVETW9kWmxVRFc3VTVJR2daUmxIZWR0VVJRV2tZREw0eTVXYVZJczN1YVRBanFxdl9KSHp4aE41R2ZtbW1SVXRYV1Atblhzckx0dVYzV3dTb2xYcnp1eTd2Y05XaS1yelpLMHNsVDMtSlVqMkdaSFBjQ2x0QU0?oc=5",
           "source": "NTVNews.id",
           "publishedAt": "2026-12-26T00:00:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Polri Target Bangun 1.500 SPPG di Indonesia pada Tahun 202",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSWtTTWhIdVhFLW8zaG9wLXVia1djVkFRcV9OaF96MF9KNEVRQ3FmckluUU1NVDNwUVJjQnlaR1Z0SkdkZlR6cFZ5ZTFFTVd0S280QmdjdXFISV9qZzI1LXRzVEpkUzdjNEJiZmpyTG56ZWZfQjY1dGFUcFJvdGFDcC1xSVcwUEpyMVdtbXhuVE1hUk5qb00tZHpkMDkwMUN5?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T22:30:41.000Z",
           "alsoIn": []
         }
       ]
@@ -42047,7 +41789,7 @@
       "keywordId": "k3",
       "title": "Gempa Bumi di Bengkulu",
       "location": "Bengkulu",
-      "count": 40,
+      "count": 39,
       "sources": 3,
       "firstSeen": "2026-10-30T08:05:11.000Z",
       "latest": "2026-12-29T22:03:37.000Z",
@@ -42324,13 +42066,6 @@
           "source": "Tribratanews",
           "publishedAt": "2026-12-25T23:57:08.000Z",
           "alsoIn": []
-        },
-        {
-          "title": "Polda Bengkulu Imbau Masyarakat Untuk Tetap Taat Prokes Covid-19",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRlRnSnRsbnZrN0Q0MlBTSDZBUVBVUnJGWXNteGVjUm5qRDVOOEZJaFZpWmlyTXhBaTJCWUVpZTFmUGtIT0NoYXkzaEJjVXFTRl9aNjdDb1NCcDBLUmE3QTJzQ29qcF9YOThNdkRCcVpMUVprSlNmZFdDSE5DYVdaX0VUWlhDa1lBSTRXMFVGQ2VOdldNS2lLZF91V1E5MmxnbEM3TEs3cVI?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T22:34:44.000Z",
-          "alsoIn": []
         }
       ]
     },
@@ -42526,8 +42261,8 @@
       "keywordId": "k3",
       "title": "Gempa Bumi di Sulawesi Tengah",
       "location": "Sulawesi Tengah",
-      "count": 42,
-      "sources": 41,
+      "count": 31,
+      "sources": 32,
       "firstSeen": "2026-10-31T02:36:24.000Z",
       "latest": "2026-12-29T20:19:36.000Z",
       "items": [
@@ -42761,85 +42496,6 @@
           "alsoIn": [
             "republika.co.id"
           ]
-        },
-        {
-          "title": "Gempa Dangkal M5,9 Guncang Toli-Toli Sulawesi Tengah, Ini Dampaknya",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmt5VW9NdEwtQzdIS3JtUnVpclV1bGFZZGFGYmJDaEM4MTVUeXJKNlpPbUFQZXR6QWV1SVRUNjJKNGZFdUlrR0dDclpyWXltZ2RFWktLNjB2X1ZhMVlGSmRxc2F1bnFraWphd2d4Z0kxU05Wa1U5MmdaWVNmVXZBdnRFcUQ0V0NRVUxjc3lGVUJQZF81WFcyZWc1TUZjcFZ6b1pILTlGTQ?oc=5",
-          "source": "Harianjogja.com",
-          "publishedAt": "2026-12-25T23:17:54.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa M5,6 Guncang Donggala Sulawesi Tengah, BMKG Pastikan Tak Berpotensi Tsunami - Berita Nasional",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZWhmVExDZndyUUVPb21RYmt0a1F5VEUxOHQyOERyZGFzNndBeFo5ckJFWkZqOU9fMi1iWlFfMFJNMXg0cnFxT0ZqZ0M0X0RjQkNiMWlwN0lJQW9sd3hBbHBsQ3V4S2FzcWN1cWRSbmFrazdhUGtES09adU1ONkpjNXJjQjdVUGJOR3hHVmh5aW1SWkZSZmNyNXljWjA3X0tVSnV1ZGpKTW0zMll4d2tpNWZSR2FSbG90SDNaMw?oc=5",
-          "source": "Berita Nasional - Media Pencerah Bangsa",
-          "publishedAt": "2026-12-25T23:16:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Magnitudo 5,9 Guncang Toli-Toli, Getaran Dirasakan hingga Dampelas",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjg0ZV9seGE0QzVqbWlnM2t4YW93UmtiaF9VR2dHWWdpUVhnLVhRVl9vbVNLVE5fR194akRzY3Y1TnIyRVRnVDRkaTZuRF9KVS1rSEgzQkRQcDEwbW5mN2dJTTU5eGtsRDRwbkRRb2FOR0R2SjludTllSE54cDV1R0tKZlB6ZVdUZHRjcVZsaWFVRkF2bXVkTUFfOEEtX25PWDlLSHd0UWI2OW5rQ2xTNXp0Qk9faV96SlNpai0wRjhEUzM0eEHSAcsBQVVfeXFMT1JQeEx0SmNpaFkybkdrb2RRcll1S2VpdGgxRE4xbm5XcHdzN01mQ1R0RmRSbXUtN2hzcGtzekhEOTNVMGhHakJ0YmVhOUluVF9GM241YzJfWXRFeDNvSXJ2VlhONk5TcWpWMHZtTUdndnp0SlRDREFQTWg4TjVyV215RFFkZEJpam15S1oxMHh2MFBwWldIeG1iV0JReHh0OUNMUkN6UUtMVFBPTi0wN2tFTk5KQUtQWDN6Y2RTSEhxdWx1dkktbmRSdjQ?oc=5",
-          "source": "SINDOnews Daerah",
-          "publishedAt": "2026-12-25T22:59:41.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa M 5,9 Guncang Tolitoli Sulawesi Tengah Tanpa Tsunami",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsTVBjejc1TnR2NmhZVjZxc2dqaTE5dnQ2UTBwV1EtczZXaHJTbzRTZTYxQUlDNlYyTmtQR1hndXp2QXIwQ2JIZklIUTNfZk5VTkZ2c09fczhCOTVpWU96Wkl5Yk0zMnFCc1E?oc=5",
-          "source": "Limapagi",
-          "publishedAt": "2026-12-25T22:56:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa M 5,9 Guncang Tolitoli BMKG Nyatakan Tak Berpotensi Tsunami",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yMUxONUNkelRSbVhNNFcxR2hxUnhmNU5FLTY2M20wSEJtMkY1ZFN1WUwyVjZNM2JIXzBrb0h5ZHJXeWtXdDJma1ZwTmt1S2dQMTNFazR3Tk9xcFFEcm1FSUF3TEo1VHVWclE?oc=5",
-          "source": "Lensa Hukum",
-          "publishedAt": "2026-12-25T22:56:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Magnitudo 5,9 Guncang Toli-Toli Sulteng Sabtu Pagi",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOVI4eGZXUW9VUkk2anRaTDdfREpiT0gyUDc2VlBrQVlmQzJoazFBWFl1WUUyRXNsUm5CQzNJWXJhWW83T2tLbE9OeVdNX21VNW1ocm8wU3JEaXpJNlkyR243SERxanExWEUxcTlrbXh1T0dLQm10M3dtNVJneGUyb2xiT3E5MW1BdUJRSy1HbXJiVmhJTEhlVXI0ZncyejBP?oc=5",
-          "source": "Media Indonesia",
-          "publishedAt": "2026-12-25T22:52:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Magnitudo 5,9 Guncang Toli-Toli Sulawesi Tengah, BMKG Nyatakan tak Berpotensi Tsunami",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM3pWMHk5RVFKZlN4ZkFtYkpNSlVqc0tmd2xqTEVqWGhYTkFXQkMwR2hZN2d1OWF3V01TRjNOaTVzVE1yN1lUQVl3X09KdVBZSGtIcHFscGl6MWpXRF9CWlNvaEFnNmlZRkxCSXRvTUM2S0xiN0d2RzdPV3JNYWR5X3VzUm9aY0pFZ2g4bTF1eTF0UEtNc1dmcnZOZ0NMWnV1TDV1N2FJRG5sNHB3S0lJQTMtc3hwY3dUZm5oc3NmSG5Fdw?oc=5",
-          "source": "gebrak.id",
-          "publishedAt": "2026-12-25T22:40:16.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Semoga Tidak Banyak Jatuh Korban! Gempa Magnitudo 5,9 Landa Wilayah Toli-Toli, Sulawesi Tengah",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORUJLWjRSTXZxVDNQYTZqay1qT0dCYXhJRTFjcWNoUTlsaU1aRThETk1jakVGd1JEamRlODNURmZRcjBsdVVRcWRnSGVjcEhsMjJDWGd0YWh1bm9EMElpRVZ0UVlUdllqUmxUMVZ0a3VWWnEzUk5SUlhOVWt4NjVpa3pkV0xTLU5rTlN2T2JpNWVmMk1SWnF4d2V0WHRXRW5pcGtKa3dPcXhPQWo3c3djNEZtdGljUGgwR3NpbkVwQ1AwZzhkcFk00gHMAUFVX3lxTE44UjUybHh5N3ZfSDFQT0RreTdFVG5OejA0UGV2eXlsbWV2c0d0V2NGTFU4QTBqRlpKZjRkczdJeUNhVlZwLWU1RHdFUHZuem84aGZBWFJQYTA1UlV6dm9tOFhmZXNQbFhXV2pXdWNQbE1fSHlNNVVNdjBKMmVJanNXUV82RUhFTURxLVdRWlBSZ2RPY2YtQUNxTVVNOUxvYVFNVzEyZVhidDdqX3dsOXVnV0cyNmN2aWZxZGpxRHB5b2pmNDRXTjNZd3JzSg?oc=5",
-          "source": "Koran Jakarta",
-          "publishedAt": "2026-12-25T22:35:00.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa M 5,9 Guncang Tolitoli Sulteng, BMKG Pastikan Tak Picu Tsunami",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUGdBcDhHeFRBZFhzWlhSX3MxUFBMb1RaTEMxMVczRUhkTDlzcGhoeXd0eU1HTnBIdzBGMXhUcmNJYzJ1X3B1WmtEbXpDNEdkVXhkWk5YNExyVkZsT1FTQlhqeHZ0c3ptM3FvRG1Ba3F4YWlROWlaeDZHRlF0TGZpLW5ETDBqbExoUWFmak9aN3FhVElma3pDMldORkl0M1AtbURGWDAtMUtaajVBWG42Sg?oc=5",
-          "source": "BeritaSatu.com",
-          "publishedAt": "2026-12-25T22:29:24.000Z",
-          "alsoIn": [
-            "CentralBatam"
-          ]
-        },
-        {
-          "title": "Gempa Bumi Terkini 5.9 M Guncang 104 km BaratLaut TOLI-TOLI-SULTENG",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNWNaVERxMnRvaGZxeGhZTGZVcEpEYmpFb25RdUxIQXd4UjBzX2pOS1YzRFp6NmdsRlE0ajVFRmhfR2JhX3Z1ZTdjdGJiazh3b2hPOVJKeVVEU0dzTXVYR3lWdDNSLWNIMHQ5V3pYNGltenBjRmptU0paWm8zTzdOSlAwcFJ3WVpxdVpVVEJVcVgzOHluaGd5MFJaS25vYThi?oc=5",
-          "source": "the OPINI",
-          "publishedAt": "2026-12-25T22:00:03.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Magnitudo 5.9 Mengguncang Toli, Sulawesi Tengah",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUZlSlJRNTQ1U2s1TVZxMFZxSi1oVUtLTm9xS2pOTmkwTmZLb1NLelRfWWl1MzNOZFVJQlZxd1prd0VWUjBENnVnZmljSjR2RHVSTTNDOFlBMjVBWXFfZXpxaFN4RTBuYW5NNGlicHBDaUI4UVdkbWgta001dGd5eHN0cF9RQTlKUXo1YnhB?oc=5",
-          "source": "totabuan.news",
-          "publishedAt": "2026-12-25T21:52:21.000Z",
-          "alsoIn": []
         }
       ]
     },
@@ -43313,8 +42969,8 @@
       "keywordId": "k3",
       "title": "Gempa Bumi di Lampung",
       "location": "Lampung",
-      "count": 39,
-      "sources": 7,
+      "count": 37,
+      "sources": 6,
       "firstSeen": "2026-11-30T13:21:00.000Z",
       "latest": "2026-12-29T19:04:36.000Z",
       "items": [
@@ -43575,20 +43231,6 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXlYeWk2SHhKRUJDQjVPdlNkNnRyT3NKaTNWSzJ4aTZPU05PVXJmLVpQRlBjaWRKdUFhWFNoY3duTG1HWTVHeFFTNFVVNGQyUkRTalR1TXFtN1FVS2ZNSk5ZMjhmMzlGbVlSX1B2V2dKcTFMVWhSV1dpSUdqTFRJMTVpcDdpU2RsNlVsQ3l1Vm10NVJrTGdiVEFR?oc=5",
           "source": "Inforiau",
           "publishedAt": "2026-12-26T00:25:47.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Magnitudo 2,5 Guncang Wilayah Pesawaran Lampung Dini Hari, BMKG Catat Kedalaman 189 Kilometer - Insiden 24",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcEhtU0ZoWGVYaWlVa3Z1ZnEzOFBrYUQzOUZVYjI5QVYyekZWR29WN2ZyaXd5RzM1Uy11WjBxLXBjV2RhYVgtcjdIbGVPeUlMRVYyWHNZRTEwRHVyNUVfcHl4TEVwSWpwWUM0X21rU3Y1WjV2SHFpdUl4MkZLMmRFTUpXeW0yT21TQ0kyR2lZY2RxcDMtSC1NYWVEeGUtSjlxR05CWTZmN1p1c1pVV2xFNzFGZzc3Ym5hU19XQmJqZ2hfV0RtRWhiMG82dWJPNGN6aERtc0YyYmJ4WE3SAeABQVVfeXFMTU56cWxBTU9weDJMcXAxeW1OQUZTcUQ2MWxoQ3JGN2ZjREtlMkZYZGtmUGdOb1ZsZjF3SzFHdWw5cVpfd05nbHEtekJ4NHd0LVZuQzVPbk4wRmxBWm9ya0JVYnB5Y2hNZXZEM2dpbTdORklyRjNTWjZDTjVMbVpMTHlSTUxXM3RNeU9HNHJUeDZCandKWlhPY0p3OVBDaVhwY0VWN2x2cjFFNWpaMk92dTNlVEhCaWtfMU5kVFhEdk1jYTluVTNsR095bzhfMGNEcndHRjFFaXJHLTljVktPNkk?oc=5",
-          "source": "Insiden 24",
-          "publishedAt": "2026-12-25T23:06:46.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Magnitudo 5,9 guncang perairan Tolitoli",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SUlIyeTlqa2lOOHh5cHJEcFRuNGROdWZTb296LWFqbk1iNUFLLXBUeHFpRjZ1ZEhTN2tzLWlfam1XR3kwdzZyVm9BQkMyLVptWkozWkNpTnFQX3ZrWGFhcHRObFRMbmc0MWtYc1dLaHU0RmRjcURFSm5Xc05KbjA?oc=5",
-          "source": "berita prioritas",
-          "publishedAt": "2026-12-25T22:45:03.000Z",
           "alsoIn": []
         }
       ]
@@ -44334,8 +43976,8 @@
       "keywordId": "k2",
       "title": "Banjir di Bandung",
       "location": "Bandung",
-      "count": 60,
-      "sources": 42,
+      "count": 59,
+      "sources": 41,
       "firstSeen": "2026-10-23T10:53:00.000Z",
       "latest": "2026-12-29T15:00:00.000Z",
       "items": [
@@ -44752,13 +44394,6 @@
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeGJVTXlWb3FKNjIxcDNZMER6WlZHZ0RaVW40S1IwVF9aLUJOa054YVNXb0hQUGkxdHRMQTZZY2RFZWdKSDU2eC1ZY2VmcERGb2d5UHdTLWpZWHc1YXRzQmpudHRtQmUxY2dyX3VqVTJTcXRZOEE0ZnhzdzV1WEJEM3lTOVU4a0RVRVhnS2gwSDRBYV8xLXRIU2tWWl9hdEVzVDNjbnNDLW4tWkdMVzhSb1NISUdiRlZGOS1sYkZrYVdqQUxZQklCSHQ0SVY3Rk94UENoN01INEhyX3hFUTlKZQ?oc=5",
           "source": "Tribunjabar.id",
           "publishedAt": "2026-12-25T23:59:03.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Banjir Rendam 80 Rumah di Rancaekek Bandung Selama Enam Hari, Warga Mengungsi ke Lembur Ambu Apon - JakartaTerkini.id",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSlp3ejNNV0JIM0NHa2lvNTdld3RKbVJFdUJCQjk3MVdYRWlTWDVpWDh6Vy1jcGlqeGxMNUo1Z1dUSmFTQ09FY3pzNUlVWWoxVGlBekc0dnVTYTlGTmxoend2Z2pYVi1qcmkxb1dfb0U3MnhBVktOWFJsZFhWOUd2V3lGRFhQWDlrSDhqaGstcXVvRHBIVTFfRlVLb1BjdzBEU0lVQncxUzUwdzBOMHhsaVBHT0ZHSEswU0ZpbFA0YXNrVXd1TUxTQkx0RW5qblRwMXBXNnltdUM4MlhxWXfSAeMBQVVfeXFMTVdkbTVybE5jNVlxLVZVNGdOYUx0SHV3OHEwd0o2N2RNcEFtSFJNdmp6OHI1VUVhdk0wTXlPeUdKREphdE5WcFBZV0dmN1ZTTENrX3gycjFCV0JNWUFwRW9EcFZHbUdwRHlZVU1Venk2aGtITmRxUW1NTTZTOV93dEtqMncyZFNTejU4YUhLcGVHbWF1WDczQXpDZ1JaaWxETHF6cG5RMmdmX19Na1RjUGZMWlY5Y0hrdUwyTDEyMVJvX042NWlsUU44c0NUelR2UDZBbnEtVS1YTkdrOG1XQ1JWMVE?oc=5",
-          "source": "JakartaTerkini.id",
-          "publishedAt": "2026-12-25T19:08:03.000Z",
           "alsoIn": []
         }
       ]
@@ -46443,7 +46078,7 @@
       "keywordId": "k3",
       "title": "Gempa Bumi di Labuan Bajo",
       "location": "Labuan Bajo",
-      "count": 8,
+      "count": 6,
       "sources": 1,
       "firstSeen": "2026-12-13T08:50:00.000Z",
       "latest": "2026-12-28T17:50:12.000Z",
@@ -46488,20 +46123,6 @@
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTUpBcTlIMjBLajhjTFZ3alFaVzU0QW5FeTBmSy1Ed2tFdkpwTGdNNXlGaWxqdWwxa1JhamZZRkZJYmt0THh2Z1JnaHB1VF9MWWVjZ20ySFJEbW84VXJEZzZDRi1qSDlRUjgxQUJrT05jdUg5c1VfbTlyS1BPRWd0T1V1dFN0eHcwUHB4VTdxU1ZRVWU5RWFobzRjU0puenFOZDA5RzhkUGlVUWVxekhXMmdoamk3cDg?oc=5",
           "source": "Tribratanews",
           "publishedAt": "2026-12-26T02:01:25.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Ini Alasan Labuan Bajo jadi Tempat Pelaksanaan AMMTC Ke-17",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeGd1bVBOVnpacFV5Wm1sTjJMR0xVNWdHV05tQ3p0UUhvNFJBOHhfcWI0QnpqWnBjVGt6VXVPMElWb2I3VHNNWHJiZjFaZTZhMFdoY3NNNk9YTElpc2lSNjNSSDhTTE0wcTNsMkRJOG9qaUwzaFZFTDhLNTQySkJlVldLYlNyN0d2aFlxQ0lHT0FVV1lucTE2VnRQOVZzeE1E?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T20:32:19.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Alat Deteksi Dini Bencana di Lokasi KTT ASEAN Dipastikan Prima",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjMyWF9Sdml4bkdaTG42OXIyVnRreUlKUDA2S1JNMUR1STI0Vk05dS1ud1VqUlM1TXJmRVhXWHl4UWdTX2lqMGJmNEFLMjFUeWdqMHc1bFJONjllYkQxWkNuVkRDUDNPcURBdUcyTnhGX0Y2Q05EVm1tQ3lIcklCN0lUYVhXSnhUUGxWc3RkUkNnOC1NM0pCWkpnWkRTeWV5RXB5Q3B3?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T20:06:37.000Z",
           "alsoIn": []
         }
       ]
@@ -47736,8 +47357,8 @@
       "keywordId": "k1",
       "title": "Kebakaran Hutan di Bandung",
       "location": "Bandung",
-      "count": 5,
-      "sources": 5,
+      "count": 4,
+      "sources": 4,
       "firstSeen": "2026-12-17T23:50:55.000Z",
       "latest": "2026-12-28T04:49:27.000Z",
       "items": [
@@ -47767,13 +47388,6 @@
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzZENGlWNVRPdUhMNTFjX3pqaFhMLUN3R3JRcVJpQk5VX3loSVVRV2ZtbHNNeEJPcnZHOFZuVC0yRlVkeHF3ZUlJZzdDd3BMM0RWckJzU09ybHZKQ05OU0Q2VjlXSk94eWVmeXdpZFN4ZEJkQlM5UDdGeHVveno2MmUtSF9xcDI1ZFEzek13X1VHVnd6Qk5PMzU3amRzWUpUUDVmMS1ianB2N1EwNldKczNkMEJvQzRp?oc=5",
           "source": "Holopis",
           "publishedAt": "2026-12-26T13:30:05.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Hari Kesembilan, Kebakaran TPA Sarimukti Belum Berhasil Dipadamkan Seluruhnya",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWG05OGZ3WGxYTktaWW1HWGUzb2d2UzNKTWNqVGRmSWZzWWpocktHZlA3dDl0SElKM19oWlpHY0VSZmMyV2pwcjh1WjhWT2wxc013aG8yVURZWHlNeERuNWRLUC01N0Y2ZnBOTllMcHJFMlNXeHNteTVlWVdIc2JNb3JpczdGcWdIWXdDYlpOaGhibHFOXzFxRVlFbFo5d0tMUXJnT25wRFFHMzVqQ1BNYmdMcmhWeHdU?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T20:24:23.000Z",
           "alsoIn": []
         }
       ]
@@ -48018,8 +47632,8 @@
       "keywordId": "k1791790471894",
       "title": "Prabowo di Sulawesi Selatan",
       "location": "Sulawesi Selatan",
-      "count": 17,
-      "sources": 17,
+      "count": 16,
+      "sources": 16,
       "firstSeen": "2026-12-20T03:47:37.000Z",
       "latest": "2026-12-28T00:59:09.000Z",
       "items": [
@@ -48133,13 +47747,6 @@
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZHBSRVN1UW9RWWJjQ1VtekpHVloxMllTdUJMalc3WEgzZjNzTU1SSkZ6U3EzeGFJNXZwRzBSa3ZPY1dBelBkNW9fNTFHcVBNeGwzVEVSclBubkU2eVFtdUFnNmJ5amtaMlZPNWVTVjhUS2NOUGd3SjFscXBhZFFxdlVfa0xSekJBSE9CY0d1bndHTVgxR0VPd0k4TDRtSjhNdWpLOHotMklONFR4cW9NbVN0aVYteGxVZ3ZGd1M4VjVqRGhjTHBWeG1PN19EUjNmVWc5MElhX2NYTUxnM2gxNk02M282UQ?oc=5",
           "source": "https://berandasulsel.com/",
           "publishedAt": "2026-12-26T03:30:36.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "[HOAKS] Edit Foto Prabowo dan Jokowi, Mahasiswi ITB Ditangkap",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT1BEWEtXdkdWRE00NEw4bW0zYVdvYXV5bFNhQ19BaUs0RXR6SVF0OUo0M0FYSVE0ZldXQ1h6T2NJQlRRZ3pmMGR5Q2xxaDN6c2NlWjRrX0kweHFzUEVSRzc5SGVaX3Y2V29tX3Fqb1FkWlZWOXVQb19Od1h6c0NsYlhsNkd3bDZrT2dmbExfeTJpb3BtdXF0TFJoZGJEY3ph?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T22:56:47.000Z",
           "alsoIn": []
         }
       ]
@@ -49714,7 +49321,7 @@
       "keywordId": "k1791790499403",
       "title": "Makan Bergizi Gratis (MBG) di Program MBG",
       "location": "Program MBG",
-      "count": 3,
+      "count": 2,
       "sources": 1,
       "firstSeen": "2026-12-11T21:45:20.000Z",
       "latest": "2026-12-26T12:01:12.000Z",
@@ -49731,13 +49338,6 @@
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVjBHTHUzN2ZqTEFsWlRVczZnMnl6bkZlX2F0cUl4cHFVaDdlWWVPVDljZmdDdWV1ZlVKZmg4Y3pvV0FVMFlFcFlucmJEalFMMndLZkhCS01ZdU1qalpkMk5rX0hpZ0NsaFFqTGxlMHdEMEZIM2w5RGhBb3daZzRUVWFPRUlHc0JOOHJHdkZPVlpuUWhSMHJjZ1Qya1ZKMTl1bFdpUzlvcEVyMDI1U2hKbko5NWJ3b28?oc=5",
           "source": "Tribratanews",
           "publishedAt": "2026-12-26T04:08:16.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Dirjenpas Sebut 36 Dapur untuk MBG di Lapas Siap Beroperasi Akhir Mei",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcno0dEprbG01NDNLZ0dKOTE4YXQxYW5ZT25LdDNMbEY3VC1iclF3bEpneEhwNlBzWEJoZ1pnR0EwdkxJVEd0WkVUVGk2ejM3ZkpXcWp3OTJhSUs3Tk9iZWduNjB6ZzlqVHIwUHVVajFFbklWQzBTY3dPY0Nrc0lCUWtTb0Y3RXU4dUF1THViWGR2TzJoamhsdy1RdnV0a1VqZFZYUjZUeWNmQTJvOWI4?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T18:38:40.000Z",
           "alsoIn": []
         }
       ]
@@ -50494,164 +50094,6 @@
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZVQ3TGQzM0xCQmFQWVR0Vzc0dVl0UzlRUkxHNF9hOFk3LUZQMVFDNWF4S2VITFVURUV0UjlhWG1yenJ5OGVEQ2xHVW94WTZ4NEJXUjJNenFnNFhLY1h2NHpvaHVTR1RCU3dGVXY4SFFwb0psMnp1czI0Q3ZWRlp2SlFaZGVGbEk?oc=5",
           "source": "Aktualita.co",
           "publishedAt": "2026-12-25T23:32:43.000Z",
-          "alsoIn": []
-        }
-      ]
-    },
-    {
-      "id": "k3|donggala",
-      "keywordId": "k3",
-      "title": "Gempa Bumi di Donggala",
-      "location": "Donggala",
-      "count": 2,
-      "sources": 2,
-      "firstSeen": "2026-12-17T13:14:00.000Z",
-      "latest": "2026-12-25T23:10:16.000Z",
-      "items": [
-        {
-          "title": "Gempa M5,6 Guncang Donggala, Warga Kaget Jelang Subuh",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdE5ZTXJSR3pBamJzSFp4OTJrTWZzMzlwWHNVNXI5UFo5a0dyZWJjelVQbDJRQm92cTF5UlpxRF8zWnNNOV91Mjl0ek1yR1lkd3ZzaTJFR21nb1NqUnN6bVpzQWs0d1Y5c3daR1ZOdDJ0Zlg1cVg3TFhMazRVSWE4XzMyZnVhVE1Fb3c?oc=5",
-          "source": "rayatimes.id",
-          "publishedAt": "2026-12-25T23:10:16.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa M 5,9 Guncang Laut Tolitoli, Getarannya Tembus hingga Dampelas Donggala! Tidak Potensi Tsunami",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNmNfQXBhWDhEOEZ4bFVNeUlhaTQ0eU1TUHRRelhKYzZSbnAyQTRmTEVjaEp0V1ZsZUdSYmRrUlhzLVVLQzlvaWpBVEkyY1M3VEo5VFF6QkpzbVphTVZZTEFCbk5vSmlIWUNvYWM1US1NUVI5YXVlME82eXNNNVNrX0F4MXYwRjRUVXl5TktBd2hXNVFOeXNKd3JWZzVKQWxfN1NfLXhVYWM2Y3NuZzZKQ3kzUTFjaVllend4Ri1pbnpFcnhqcm1GajNNS3NQV053VUREc2RPb1FDcS1zaHU4UTVQem96UGhWNzN4cHl1M09Ddw?oc=5",
-          "source": "Butol Post",
-          "publishedAt": "2026-12-25T22:39:46.000Z",
-          "alsoIn": []
-        }
-      ]
-    },
-    {
-      "id": "k2|desa-goti",
-      "keywordId": "k2",
-      "title": "Banjir di Desa Goti",
-      "location": "Desa Goti",
-      "count": 1,
-      "sources": 1,
-      "firstSeen": "2026-12-25T23:05:00.000Z",
-      "latest": "2026-12-25T23:05:00.000Z",
-      "items": [
-        {
-          "title": "Pemko Padangsidimpuan dan Warga Bergotong Royong Atasi Banjir di Desa Goti dan Manegen",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBLRXl5NmNfR0MzdFJvMjl3RXo1VWx0TXlYTWItWlhfSE55OUk4THZtUEFobkY0b3ZsSVhyZ25abkpXODVFeEZMMHVqNmFQVkhta1lDb0NjdDFsaGNFT1pUQkxJemxwd0RnMGZkcGlXSTZsM2tYWk5rUmFhVEQ4dDBlUVFENUEwM1o1NFRUNA?oc=5",
-          "source": "Pemerintah Kota Padangsidimpuan",
-          "publishedAt": "2026-12-25T23:05:00.000Z",
-          "alsoIn": []
-        }
-      ]
-    },
-    {
-      "id": "k1|poso",
-      "keywordId": "k1",
-      "title": "Kebakaran Hutan di Poso",
-      "location": "Poso",
-      "count": 1,
-      "sources": 1,
-      "firstSeen": "2026-12-24T14:24:50.000Z",
-      "latest": "2026-12-25T22:49:40.000Z",
-      "items": [
-        {
-          "title": "Polri Bersama Petugas Gabungan Berjibaku Padamkan Karhutla di Poso",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmQ4bVZRU0lMcXdZSTlDS0Y2Z1BhTjBPQ2NJS2s3RTM3WktiakgwbHFqczVIdHdUR283Ql83c3BxRHZZS284YUZzSWo2amttRVJ4TFkwZENJaUp1TlpuWkxMLVNvRkpWX28yRHJMbUVqelJnUFNhMjc1aTV5WHJSYjBfR3JyWEo2MUdWMnlWUU1CQklzNWpib0E5U3BUdE5KVEZwOE5yV0NWMFU?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T22:49:40.000Z",
-          "alsoIn": []
-        }
-      ]
-    },
-    {
-      "id": "k3|laut-kedalaman-10-km",
-      "keywordId": "k3",
-      "title": "Gempa Bumi di Laut Kedalaman 10 Km",
-      "location": "Laut Kedalaman 10 Km",
-      "count": 3,
-      "sources": 6,
-      "firstSeen": "2026-12-25T22:10:32.000Z",
-      "latest": "2026-12-25T22:46:43.000Z",
-      "items": [
-        {
-          "title": "Gempa M 5,9 Guncang Barat Laut Toli-Toli, Kedalaman 10 Km",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUXVZam1mRHlTWklsekdrbGJ2ZzRwaW9VRVpmY3lvOXFTbGd6aWhFRjE5REo0VlU2cGRORlhCZ29jcmF0azJseFp2S2ZLN0gtRGc3Wl9EMkRDRHQ3Mm0wRkFKWFRHNnEtRGlsVFI1SG4zRnE1RHBEWE9zZ2tTY2pBNDg2amhMVFE?oc=5",
-          "source": "gadget.qoo10.co.id",
-          "publishedAt": "2026-12-25T22:46:43.000Z",
-          "alsoIn": []
-        },
-        {
-          "title": "Gempa Magnitudo 5,9 Guncang Perairan Barat Laut Toli-Toli",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zSy1ZZm9EcjNnNVIwNUpDaDVmRmF4SEg2SjJYUFQxaU5zclZqQ3V5SlBFTXVfSFc2ZmVLUDBhUGFsWlJhU3RuSkR1c0lWcDk2R3l4SS14MFlsMW9YZ3c?oc=5",
-          "source": "Peradaban.id",
-          "publishedAt": "2026-12-25T22:42:00.000Z",
-          "alsoIn": [
-            "BeritaJejaring.co.id",
-            "CentralBatam",
-            "Limapagi"
-          ]
-        },
-        {
-          "title": "Gempa Toli-Toli M5,9 Subuh Ini, Pusat di Laut Kedalaman 10 Km",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Ja3dkV2ZQNjg1dXdud2FsLVNOczR4NUV1MFpnRkMxcW1BZTloekx6S2FlRW13VTJMV0VsVVZBVHB6Wk4tQlhWckFXdm92dEE1dnNqZ212c0tQNmkyS01uX3ByNEM2bzBfYmpCZTdROFE5LVpfamJ5SkN3?oc=5",
-          "source": "JournalArta",
-          "publishedAt": "2026-12-25T22:10:32.000Z",
-          "alsoIn": []
-        }
-      ]
-    },
-    {
-      "id": "k2|tuban",
-      "keywordId": "k2",
-      "title": "Banjir di Tuban",
-      "location": "Tuban",
-      "count": 1,
-      "sources": 1,
-      "firstSeen": "2026-12-14T04:36:18.000Z",
-      "latest": "2026-12-25T20:45:15.000Z",
-      "items": [
-        {
-          "title": "Kabupaten Tuban Berpotensi Diguyur Hujan Lebat Disertai Petir Pagi Ini, BMKG Terbitkan Peringatan Dini, Mulai Pukul 10.40 WIB",
-          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxORmZSQkV4VGRmSmRXekk0VGdMcy1vTDhVS0ZNWm5MeGFOSW9xemtucU0zajQ1VjNCQ1JvX1BoRzRTTy1MRlVyQXVTVU94dXpNY05FM1htNjZKU2lBNkQyMDBTRUpvSnU2SUZ5MjdpY2xXNkJteS1Kb3NQVjkxWUdzMWVwY3V1WkdOLWFPQUIyUlRMS0l6dXNuZHh6ay1TMGR0dXQ1WWItR2Uwc193eWItbk82Vm5Tc1doa09xNlh5M2lkbWpZd0ZMY050ZXllSTU2akJoRUZLOXlkclN0di11by1PTkZHWDd6cEh6amRIR21QZW9kTE1tNHVyYzdDYUhiWmtzYlF1QWlWd2VtWkdvZ0VpZzVvemNoa0VYbg?oc=5",
-          "source": "Databoks",
-          "publishedAt": "2026-12-25T20:45:15.000Z",
-          "alsoIn": []
-        }
-      ]
-    },
-    {
-      "id": "k3|morowali",
-      "keywordId": "k3",
-      "title": "Gempa Bumi di Morowali",
-      "location": "Morowali",
-      "count": 1,
-      "sources": 1,
-      "firstSeen": "2026-12-17T16:49:12.000Z",
-      "latest": "2026-12-25T20:30:56.000Z",
-      "items": [
-        {
-          "title": "Polda Sulteng ungkap dugaan penyalahgunaan BBM subsidi di Morowali Utara",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEo4UXlGdUNfNHJGWnUtSmttdHJveFJKMV9XVUxQVGE1bEJzeXpfUF85RXFOa29PY2RiTWJ4OEJWT01IbUZyMjBOQ2tNZXRQZ192SmFUVlhnaGViMG5RM2cxTEJ3aFNESEE3dm9qd0pldXlvOTdIdktMaTRNQ2FBQk04OUZzREhfYUo4UHpLUVp2c1h5dDdCNm1MRnRNVW9WWWZ5ZjlRdjE0dzAtbGdIb1N4SQ?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T20:30:56.000Z",
-          "alsoIn": []
-        }
-      ]
-    },
-    {
-      "id": "k1|sumatera",
-      "keywordId": "k1",
-      "title": "Kebakaran Hutan di Sumatera",
-      "location": "Sumatera",
-      "count": 1,
-      "sources": 1,
-      "firstSeen": "2026-12-21T21:55:42.000Z",
-      "latest": "2026-12-25T19:01:51.000Z",
-      "items": [
-        {
-          "title": "Personel Brimob Lintas Daerah Dikerahkan Bantu Penanganan Karhutla di Sumatera dan Kalimantan",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbG5sLVBNM19rV0VzdHNMSUJyczI3NmttWXRvdkRXOWtrcm42UkhNWmJwbWlUb2NNVG41N0xQUUhGQWZ3Si11ZjI1TVVEbTNqNUVzUnUyV2FZZGdqVG90RkZsbHVNRFo1MGp2MFRlajAtbnQ2THhVdFEtUm51ZzJVS1RVTUZYOEhORk1seFUwcmllVWgxMTlnTFJ0QlNCWVVmc2JJYjFUc3puVURDVWxlUWFmcE9tWEN3Ty1jU2g0VElPUThweURTMktaY2xISjQ?oc=5",
-          "source": "Tribratanews",
-          "publishedAt": "2026-12-25T19:01:51.000Z",
           "alsoIn": []
         }
       ]
